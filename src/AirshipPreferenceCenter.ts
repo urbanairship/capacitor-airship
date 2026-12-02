@@ -45,10 +45,10 @@ export class AirshipPreferenceCenter {
     preferenceCenterId: string,
     autoLaunch: boolean,
   ): Promise<void> {
-    return this.plugin.perform('preferenceCenter#getConfig', [
-      preferenceCenterId,
-      autoLaunch,
-    ]);
+    return this.plugin.perform(
+      'preferenceCenter#setAutoLaunchPreferenceCenter',
+      [preferenceCenterId, autoLaunch],
+    );
   }
 
   /**
