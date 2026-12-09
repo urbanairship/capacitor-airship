@@ -555,7 +555,7 @@
 			repositoryURL = "https://github.com/urbanairship/airship-mobile-framework-proxy.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 16.1.0;
+				minimumVersion = 16.2.0;
 			};
 		};
 		AE22540ABD0E13BAA9A0C8F7 /* XCRemoteSwiftPackageReference "ios-library" */ = {
@@ -563,7 +563,7 @@
 			repositoryURL = "https://github.com/urbanairship/ios-library.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 21.2.0;
+				minimumVersion = 21.3.0;
 			};
 		};
 		EDE93CD6EA86FE6F9E3B8CA0 /* XCRemoteSwiftPackageReference "capacitor-swift-pm" */ = {
