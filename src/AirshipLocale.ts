@@ -28,6 +28,6 @@ export class AirshipLocale {
    * @returns A promise with the result.
    */
   public getLocale(): Promise<string> {
-    return this.plugin.perform('locale#getLocale');
+    return this.plugin.perform('locale#getCurrentLocale');
   }
 }
