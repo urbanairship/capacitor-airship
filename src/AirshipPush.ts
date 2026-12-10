@@ -231,7 +231,7 @@ export class AirshipPushIOS {
    * Checks if quiet time is enabled or not.
    * @returns A promise with the result.
    */
-  public isQuietTimeEnabled(): Promise<void> {
+  public isQuietTimeEnabled(): Promise<boolean> {
     return this.plugin.perform('push#ios#isQuietTimeEnabled');
   }
 
