@@ -878,7 +878,7 @@ export interface LiveActivity {
   /**
    * The attribute types.
    */
-  attributeTypes: string;
+  attributesType: string;
   /**
    * The content.
    */
