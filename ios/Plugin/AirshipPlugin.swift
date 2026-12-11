@@ -31,7 +31,8 @@ public class AirshipPlugin: CAPPlugin, CAPBridgedPlugin, @unchecked Sendable {
          .pushReceived: "push_received",
          .notificationStatusChanged: "notification_status_changed",
          .liveActivitiesUpdated: "ios_live_activities_updated",
-         .pendingEmbeddedUpdated: "pending_embedded_updated"
+         .pendingEmbeddedUpdated: "pending_embedded_updated",
+         .featureFlagStatusChanged: "feature_flag_status_changed"
      ]
 
     public override func load() {
