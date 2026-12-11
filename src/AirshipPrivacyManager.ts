@@ -47,7 +47,7 @@ export class AirshipPrivacyManager {
    * @param features The features to check.
    * @returns A promise with the result.
    */
-  public isFeaturesEnabled(features: Feature[]): Promise<void> {
+  public isFeaturesEnabled(features: Feature[]): Promise<boolean> {
     return this.plugin.perform('privacyManager#isFeaturesEnabled', features);
   }
 }
