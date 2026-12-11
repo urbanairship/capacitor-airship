@@ -1,13 +1,13 @@
 {
-  "originHash" : "dff0573828665ccf9cbba9d4641de62bb2c0bd6951748739340ea724b635bba1",
+  "originHash" : "f1fa2e145e110047b46007e5878d97b6eb13ccb19622bcb01df6a0522ecfb5ca",
   "pins" : [
     {
       "identity" : "airship-mobile-framework-proxy",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/urbanairship/airship-mobile-framework-proxy.git",
       "state" : {
-        "revision" : "97bcc5ef33a00da0b4c9bf9e969db06167a49220",
-        "version" : "16.0.1"
+        "revision" : "80f354fd29e8dd6e13e2fc8d2665a6f066e83393",
+        "version" : "16.2.0"
       }
     },
     {
@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/urbanairship/ios-library.git",
       "state" : {
-        "revision" : "67cd1cb0c2cfd7f0748d247a876a9ed77181e107",
-        "version" : "21.0.2"
+        "revision" : "7922d7e43fbba12eb48742ab7b10abec92c166be",
+        "version" : "21.3.0"
       }
     }
   ],
